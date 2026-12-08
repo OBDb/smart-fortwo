@@ -366,6 +366,10 @@
   "signals": [
     {"id": "FORTWO_EQA_SERVICE_DIST", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance to next service"}
   ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "2006"}, "freq": 1,
+  "signals": [
+    {"id": "FORTWO_KLEMME_87_FEEDBACK", "path": "Engine", "fmt": { "len": 16, "max": 1279, "mul": 19531, "div": 1000000, "unit": "volts" }, "name": "Terminal 87 feedback"}
+  ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "2041"}, "freq": 60,
   "signals": [
     {"id": "FORTWO_ED_VAC_P1", "path": "Brakes", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Vacuum pump pressure 1"}
@@ -390,6 +394,10 @@
   "signals": [
     {"id": "FORTWO_ED_PUMP_T", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Coolant pump temperature"}
   ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "3008"}, "freq": 1,
+  "signals": [
+    {"id": "FORTWO_KLEMME_15_STAT", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Terminal 15 status"}
+  ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "6308"}, "freq": 600,
   "signals": [
     {"id": "FORTWO_ED_BAT_AGE", "path": "Battery", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "percent" }, "name": "Battery age condition"}
@@ -405,6 +413,10 @@
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "6321"}, "freq": 600,
   "signals": [
     {"id": "FORTWO_ED_HEATER_HOURS", "path": "Stats", "fmt": { "len": 16, "max": 65535, "unit": "hours" }, "name": "Battery heater operating time"}
+  ]},
+{ "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "D027"}, "freq": 1,
+  "signals": [
+    {"id": "FORTWO_KLEMME_87_STAT", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Terminal 87 status"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "D032"}, "freq": 60,
   "signals": [
