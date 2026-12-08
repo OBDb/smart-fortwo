@@ -356,7 +356,7 @@
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"22": "6075"}, "freq": 1,
   "signals": [
-    {"id": "FORTWO_EQA_HV_V", "path": "Battery", "fmt": { "len": 16, "max": 100, "mul": 25, "div": 1000, "unit": "volts" }, "name": "HV battery voltage"}
+    {"id": "FORTWO_EQA_HV_V", "path": "Battery", "fmt": { "len": 16, "max": 100, "mul": 25, "div": 1000, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"22": "6502"}, "freq": 1,
   "signals": [
@@ -376,7 +376,7 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "2047"}, "freq": 60,
   "signals": [
-    {"id": "FORTWO_ED_COOLANT_T", "path": "Engine", "fmt": { "len": 16, "max": 8191.875, "div": 8, "unit": "celsius" }, "name": "Coolant temperature"}
+    {"id": "FORTWO_ED_COOLANT_T", "path": "Engine", "fmt": { "len": 16, "max": 8191.875, "div": 8, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "2308"}, "freq": 60,
   "signals": [
@@ -436,11 +436,11 @@
   ]},
 { "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "0203"}, "freq": 5,
   "signals": [
-    {"id": "FORTWO_ED_HV_A", "path": "Battery", "fmt": { "len": 16, "max": 1023.9687, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV battery current"}
+    {"id": "FORTWO_ED_HV_A", "path": "Battery", "fmt": { "len": 16, "max": 1023.9687, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "0204"}, "freq": 10,
   "signals": [
-    {"id": "FORTWO_ED_HV_V", "path": "Battery", "fmt": {"bix": 64, "len": 16, "max": 1023.9843, "div": 64, "unit": "volts" }, "name": "HV battery voltage"}
+    {"id": "FORTWO_ED_HV_V", "path": "Battery", "fmt": {"bix": 64, "len": 16, "max": 1023.9843, "div": 64, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "0207"}, "freq": 60,
   "signals": [
