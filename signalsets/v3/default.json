@@ -322,6 +322,10 @@
   "signals": [
     {"id": "FORTWO_PLUG", "path": "Battery", "fmt": {"bix": 4, "len": 4, "max": 1, "unit": "yesno" }, "name": "Charging plug detected", "suggestedMetric": "pluggedIn"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3451"}, "freq": 30,
+  "signals": [
+    {"id": "FORTWO_RAW_7E4_3451", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3451", "description": "Captured to learn this reply's layout. Candidate: driving range."}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3494"}, "freq": 10,
   "signals": [
     {"id": "FORTWO_DCDC_P", "path": "Electrical", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "watts" }, "name": "DC/DC output power"}
