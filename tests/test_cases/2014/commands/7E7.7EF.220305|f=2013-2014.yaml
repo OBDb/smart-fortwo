@@ -1,0 +1,9 @@
+# Synthetic decoder examples for 2014, fortwo electric drive.
+command_id: 7E7.7EF.220305|f=2013-2014
+test_cases:
+- expected_values:
+    FORTWO_ED3_CAP_EST: 57.6
+  response: '7EF056203055100'
+- expected_values:
+    FORTWO_ED3_CAP_EST: -1
+  response: '7EF05620305FE98'

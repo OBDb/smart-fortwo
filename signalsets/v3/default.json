@@ -46,6 +46,10 @@
   "signals": [
     {"id": "FORTWO_SVC_DAYS", "path": "Details", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Days to next service"}
   ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0207"}, "freq": 600, "filter": { "from": 2017, "to": 2024 },
+  "signals": [
+    {"id": "FORTWO_ED4_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Distance recorded by cluster, candidate", "description": "453 electric drive and EQ only. Compare the three-byte value with the displayed distance in kilometers."}
+  ]},
 { "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "200C"}, "freq": 20,
   "signals": [
     {"id": "FORTWO_AAT", "path": "Climate", "fmt": {"bix": 16, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Outside temperature"}
@@ -434,6 +438,10 @@
   "signals": [
     {"id": "FORTWO_ED_HEATER_ON", "path": "Battery", "fmt": { "len": 8, "max": 1, "unit": "offon" }, "name": "Battery heater on"}
   ]},
+{ "hdr": "7E7", "rax": "7EF", "dbg": true, "cmd": {"22": "0101"}, "freq": 600, "filter": { "from": 2013, "to": 2014 },
+  "signals": [
+    {"id": "FORTWO_ED3_BMS_0101", "path": "Battery", "fmt": { "len": 24, "max": 16777215, "unit": "scalar" }, "name": "Battery controller record 0101, raw", "description": "451 electric drive only. Preserve the first three bytes in wire order to compare changes with capacity readings. Counter meaning is unknown."}
+  ]},
 { "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "0201"}, "freq": 60,
   "signals": [
     {"id": "FORTWO_ED_HV_T", "path": "Battery", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "HV battery temperature"}
@@ -564,6 +572,14 @@
   "signals": [
     {"id": "FORTWO_ED_ISO",      "path": "Battery", "fmt": {           "len": 16, "max": 65534, "nullmax": 65534, "unit": "kiloohms" }, "name": "HV isolation resistance"},
     {"id": "FORTWO_ED_DC_FAULT", "path": "Battery", "fmt": {"bix": 16, "len": 8,  "max": 255,                     "unit": "scalar"   }, "name": "HV DC fault code"}
+  ]},
+{ "hdr": "7E7", "rax": "7EF", "dbg": true, "cmd": {"22": "0305"}, "freq": 600, "filter": { "from": 2013, "to": 2014 },
+  "signals": [
+    {"id": "FORTWO_ED3_CAP_EST", "path": "Battery", "fmt": { "len": 16, "max": 91.019445, "min": -91.022223, "div": 360, "sign": true, "unit": "ampereHours" }, "name": "Battery capacity estimate, experimental", "description": "451 electric drive only. Compare this provisional capacity scale with measured capacity. Reference conditions and invalid codes are unknown."}
+  ]},
+{ "hdr": "7E7", "rax": "7EF", "dbg": true, "cmd": {"22": "0309"}, "freq": 600, "filter": { "from": 2013, "to": 2014 },
+  "signals": [
+    {"id": "FORTWO_ED3_CAP_LOSS", "path": "Battery", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "div": 1000, "sign": true, "unit": "percent" }, "name": "Battery capacity loss estimate, experimental", "description": "451 electric drive only. Investigate changes with battery age. Sign and percentage scale need confirmation."}
   ]},
 { "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "030B"}, "freq": 600,
   "signals": [

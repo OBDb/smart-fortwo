@@ -1,0 +1,9 @@
+# Synthetic decoder examples for 2014, fortwo electric drive.
+command_id: 7E7.7EF.220101|f=2013-2014
+test_cases:
+- expected_values:
+    FORTWO_ED3_BMS_0101: 66051
+  response: '7EF06620101010203'
+- expected_values:
+    FORTWO_ED3_BMS_0101: 8388609
+  response: '7EF06620101800001'

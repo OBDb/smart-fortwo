@@ -1,0 +1,9 @@
+# Synthetic decoder examples for 2018, fortwo electric drive.
+command_id: 743.763.220207|f=2017-2024
+test_cases:
+- expected_values:
+    FORTWO_ED4_ODO: 66051
+  response: '76306620207010203'
+- expected_values:
+    FORTWO_ED4_ODO: 4660
+  response: '76306620207001234'
