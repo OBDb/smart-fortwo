@@ -46,6 +46,10 @@
   "signals": [
     {"id": "FORTWO_SVC_DAYS", "path": "Details", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Days to next service"}
   ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0207"}, "freq": 30,
+  "signals": [
+    {"id": "FORTWO_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
 { "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "200C"}, "freq": 20,
   "signals": [
     {"id": "FORTWO_AAT", "path": "Climate", "fmt": {"bix": 16, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Outside temperature"}
@@ -564,6 +568,14 @@
   "signals": [
     {"id": "FORTWO_ED_ISO",      "path": "Battery", "fmt": {           "len": 16, "max": 65534, "nullmax": 65534, "unit": "kiloohms" }, "name": "HV isolation resistance"},
     {"id": "FORTWO_ED_DC_FAULT", "path": "Battery", "fmt": {"bix": 16, "len": 8,  "max": 255,                     "unit": "scalar"   }, "name": "HV DC fault code"}
+  ]},
+{ "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "0305"}, "freq": 3600,
+  "signals": [
+    {"id": "FORTWO_ED_CAP", "path": "Battery", "fmt": { "len": 16, "max": 91.01, "min": -91.02, "div": 360, "sign": true, "unit": "ampereHours" }, "name": "Battery capacity"}
+  ]},
+{ "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "0309"}, "freq": 3600,
+  "signals": [
+    {"id": "FORTWO_ED_CAP_LOSS", "path": "Battery", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "percent" }, "name": "Battery capacity loss"}
   ]},
 { "hdr": "7E7", "rax": "7EF", "fcm1": true, "dbg": true, "cmd": {"22": "030B"}, "freq": 600,
   "signals": [
